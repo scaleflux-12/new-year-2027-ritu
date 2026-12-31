@@ -113,6 +113,7 @@ else if(step==3){step=4;art=ritu;scatter();make();say('Meri Ritu','Meri sabse kh
 else if(step<7){card(step-4);step++;hold(1200)}
 else{step=2;$('stage').style.display='none';$('txt').style.display='';art=null;P.forEach(p=>{p.tx=R()*W;p.ty=R()*H;p.col='#ffffff'});say('Happy New Year 2027','<small>chhuo, phir se shuru karein</small>')}}
 document.body.onclick=go;
+onhashchange=()=>location.reload();
 document.addEventListener('visibilitychange',()=>{if(document.hidden)au.pause()});
 au.onpause=()=>{$('snd').textContent='♪ Voice on';if(step)$('m').textContent='Gaana chalane ke liye chhuo ♪'};
 function fit(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);make()}
